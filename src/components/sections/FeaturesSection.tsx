@@ -80,10 +80,10 @@ function ProductCard({ product }: { product: typeof burgerProducts[0] }) {
             {product.price.toLocaleString('de-DE', { style: 'currency', currency: 'EUR' })}
           </span>
         </div>
-        <button className="w-full flex items-center justify-center gap-1.5 bg-dark text-white font-heading font-bold text-xs py-2.5 rounded-sm hover:bg-primary transition-colors duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
+        {/* <button className="w-full flex items-center justify-center gap-1.5 bg-dark text-white font-heading font-bold text-xs py-2.5 rounded-sm hover:bg-primary transition-colors duration-200 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary">
           <ShoppingCart className="w-3.5 h-3.5" />
           In den Warenkorb
-        </button>
+        </button> */}
       </div>
     </motion.article>
   )
