@@ -1,0 +1,49 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: 'Open Sans', system-ui, sans-serif;
+    background-color: #ffffff;
+    color: #1c1c1c;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Montserrat', system-ui, sans-serif;
+  }
+}
+
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+
+  .font-display {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+
+  .dotted-line {
+    background-image: repeating-linear-gradient(
+      to right,
+      #d1d5db 0,
+      #d1d5db 4px,
+      transparent 4px,
+      transparent 10px
+    );
+    background-size: 10px 1px;
+    background-repeat: repeat-x;
+    background-position: center;
+  }
+}
